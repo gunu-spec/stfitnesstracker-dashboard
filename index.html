@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="dash">
+<header class="hdr">
+  <div class="h-lft">
+<h1 class="logo">FitTrack Pro</h1>
+  <p class="sub">Real-time fitness analytics dashboard</p>
+</div>
+  <div class="h-rgt">
+<div class="u-info">
+  <img src="" class="usr-pic">
+<div class="u-det">
+  <span class="u-nm">Atharva Zope</span>
+<span class="u-rl">Premium Member </div>
+</div>
+  </div>
+</header>
+
+<div class="st-sum">
+  <div class="st-crd">
+<div class="st-icn" style="background-color: #e3f2fd;"></div>
+  <div class="st-cnt">
+<h3 class="s-val" id="sv-1">12,548</h3>
+  <p class="s-lbl">Daily Steps</p>
+</div>
+  </div>
+<div class="st-crd">
+  <div class="st-icn" style="background-color: #f3e5f5;"></div>
+<div class="st-cnt">
+  <h3 class="s-val" id="sv-2">2,850</h3>
+<p class="s-lbl">Calories Burned</p>
+  </div>
+</div>
+  <div class="st-crd">
+<div class="st-icn" style="background-color: #e8f5e9;"></div>
+  <div class="st-cnt">
+<h3 class="s-val" id="sv-3">1h 42m</h3>
+  <p class="s-lbl">Active Time</p>
+</div>
+  </div>
+<div class="st-crd">
+  <div class="st-icn" style="background-color: #fff3e0;"></div>
+<div class="st-cnt">
+  <h3 class="s-val" id="sv-4">94%</h3>
+<p class="s-lbl">Goal Completion</p>
+  </div>
+</div>
+  </div>
+
+<div class="ctrls">
+  <div class="c-grp">
+<label for="w-sel">Select Week:</label>
+  <select id="w-sel">
+<option value="this-week">This Week</option>
+  <option value="last-week">Last Week</option>
+<option value="two-weeks-ago">Two Weeks Ago</option>
+  </select>
+<button id="r-btn">Refresh Data</button>
+  </div>
+<div class="d-rng">
+  <span>Apr 15 - Apr 21, 2026</span>
+</div>
+  </div>
+
+<div class="c-grd">
+  <div class="c-cont">
+<div class="c-hdr">
+  <h2>Daily Steps Trend</h2>
+</div>
+  <div class="c-wrp">
+<canvas id="l-crt"></canvas>
+  </div>
+</div>
+
+  <div class="c-cont">
+<div class="c-hdr">
+  <h2>Activity Distribution</h2>
+</div>
+  <div class="c-wrp">
+<canvas id="p-crt"></canvas>
+  </div>
+</div>
+
+  <div class="c-cont">
+<div class="c-hdr">
+  <h2>Weekly Comparison</h2>
+</div>
+  <div class="c-wrp">
+<canvas id="b-crt"></canvas>
+  </div>
+</div>
+
+  <div class="c-cont">
+<div class="c-hdr">
+  <h2>Heart Rate Zones</h2>
+</div>
+  <div class="c-wrp">
+<canvas id="d-crt"></canvas>
+  </div>
+</div>
+  </div>
+
+<footer class="ftr">
+  <p>made by Atharva Zope(123B1D067)</p>
+</footer>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

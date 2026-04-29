@@ -1,0 +1,65 @@
+body {
+background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+color: #333; margin: 0; padding: 20px
+}
+.dash {
+  background: #fff;
+max-width: 1200px; margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+border-radius: 10px; overflow: hidden;
+}
+.hdr {
+  background-color: #0d6efd; color: #fff;
+padding: 20px; display: flex; justify-content: space-between
+}
+.logo { margin: 0; font-size: 24px }
+.sub { margin: 5px 0 0 0; font-size: 14px; opacity: 0.8 }
+.u-info {
+  display: flex; align-items: center; gap: 10px;
+}
+.usr-pic {
+  width: 45px; height: 45px; border-radius: 50%;
+background: #ccc; border: 2px solid #fff; display: block;
+}
+.u-det { display: flex; flex-direction: column; }
+.u-nm { font-weight: bold; }
+.u-rl { font-size: 12px; opacity: 0.8; }
+.st-sum {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+gap: 20px; padding: 20px; background: #f8f9fa
+}
+.st-crd {
+  background: #fff; padding: 15px; border-radius: 8px;
+display: flex; align-items: center; gap: 15px; border: 1px solid #ddd;
+}
+.st-icn { width: 50px; height: 50px; border-radius: 8px; }
+.s-val { margin: 0; font-size: 24px; color: #111 }
+.s-lbl { margin: 5px 0 0 0; font-size: 13px; color: #666 }
+.ctrls {
+  padding: 15px 20px; border-bottom: 1px solid #eee;
+display: flex; justify-content: space-between; align-items: center;
+}
+.c-grp select { padding: 5px; border-radius: 4px; }
+.c-grp button { 
+  padding: 6px 12px; background: #0d6efd; color: #fff; 
+border: none; border-radius: 4px; cursor: pointer 
+}
+.c-grd {
+  display: grid; grid-template-columns: 1fr 1fr;
+gap: 20px; padding: 20px;
+}
+.c-cont {
+  border: 1px solid #eee; padding: 15px;
+border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.02)
+}
+.c-hdr h2 { margin: 0 0 15px 0; font-size: 18px }
+.c-wrp { position: relative; height: 250px; width: 100% }
+.ftr {
+  background: #222; color: #ccc; padding: 15px 20px; text-align: center;
+}
+@media (max-width: 768px) {
+  .st-sum { grid-template-columns: 1fr 1fr; }
+.c-grd { grid-template-columns: 1fr; }
+  .hdr { flex-direction: column; text-align: center; gap: 15px }
+}
